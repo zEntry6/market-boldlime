@@ -1,0 +1,481 @@
+[
+ {
+  "id": "inventory",
+  "name": "Inventory System",
+  "cat": "system",
+  "icon": "box",
+  "color": "#b5f13d",
+  "price": 150000,
+  "term": "sekali bayar",
+  "badge": "Best seller",
+  "best": 1,
+  "desc": "Inventory grid + hotbar, stack item, drag & drop, tersimpan otomatis.",
+  "feat": [
+   "Grid + hotbar responsif",
+   "Stack & sort item",
+   "DataStore tersimpan otomatis",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/inventory.png",
+  "name_en": "Inventory System",
+  "desc_en": "Inventory grid + hotbar, item stacking, drag & drop, auto-saved.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "quest",
+  "name": "Quest System",
+  "cat": "system",
+  "icon": "quest",
+  "color": "#ffc531",
+  "price": 150000,
+  "term": "sekali bayar",
+  "desc": "Quest harian & cerita dengan tracker, reward, dan NPC giver.",
+  "feat": [
+   "Quest tracker di HUD",
+   "Reward coin/item/XP",
+   "NPC quest giver",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/quest.png",
+  "name_en": "Quest System",
+  "desc_en": "Daily & story quests with tracker, rewards, and NPC givers.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "shop",
+  "name": "Shop + Gamepass",
+  "cat": "system",
+  "icon": "shop",
+  "color": "#4cc9f0",
+  "price": 200000,
+  "term": "sekali bayar",
+  "badge": "Best seller",
+  "best": 1,
+  "desc": "Toko in-game lengkap: beli pakai coin, Robux gamepass & developer product.",
+  "feat": [
+   "Gamepass + dev product",
+   "Kategori & search item",
+   "Cek kepemilikan otomatis",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/shop.png",
+  "name_en": "Shop + Gamepass",
+  "desc_en": "Complete in-game shop: buy with coins, Robux gamepasses & developer products.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "save",
+  "name": "DataStore / Save System",
+  "cat": "system",
+  "icon": "save",
+  "color": "#b388ff",
+  "price": 175000,
+  "term": "sekali bayar",
+  "desc": "Penyimpanan data pemain aman: autosave, session lock, anti data-loss.",
+  "feat": [
+   "Session locking",
+   "Autosave berkala",
+   "Retry saat gagal",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/save.png",
+  "name_en": "DataStore / Save System",
+  "desc_en": "Safe player data storage: autosave, session lock, anti data-loss.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "combat",
+  "name": "Combat System",
+  "cat": "system",
+  "icon": "sword",
+  "color": "#e5484d",
+  "price": 350000,
+  "term": "sekali bayar",
+  "badge": "Premium",
+  "desc": "Combat melee + skill, hitbox server-side, animasi & VFX dasar.",
+  "feat": [
+   "Hitbox server-authoritative",
+   "Combo & skill cooldown",
+   "Damage number & VFX",
+   "Garansi bug-fix 30 hari"
+  ],
+  "image": "/img/combat.png",
+  "name_en": "Combat System",
+  "desc_en": "Melee combat + skills, server-side hitboxes, basic animation & VFX.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "pet",
+  "name": "Pet System",
+  "cat": "system",
+  "icon": "pet",
+  "color": "#ff9f68",
+  "price": 300000,
+  "term": "sekali bayar",
+  "desc": "Pet mengikuti pemain, equip/unequip, rarity, dan bonus stat.",
+  "feat": [
+   "Follow & equip pet",
+   "Rarity & bonus stat",
+   "Egg hatching dasar",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/pet.png",
+  "name_en": "Pet System",
+  "desc_en": "Pets follow the player, equip/unequip, rarity, and stat bonuses.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "leaderboard",
+  "name": "Leaderboard Global",
+  "cat": "system",
+  "icon": "trophy",
+  "color": "#ffd166",
+  "price": 125000,
+  "term": "sekali bayar",
+  "desc": "Papan peringkat global OrderedDataStore, update berkala, tampil di map & UI.",
+  "feat": [
+   "Top 100 global",
+   "Update otomatis",
+   "Tampil 3D + UI",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/leaderboard.png",
+  "name_en": "Global Leaderboard",
+  "desc_en": "Global ranking board with OrderedDataStore, periodic updates, shown in map & UI.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "daily",
+  "name": "Daily Reward",
+  "cat": "system",
+  "icon": "gift",
+  "color": "#7bf1a8",
+  "price": 125000,
+  "term": "sekali bayar",
+  "desc": "Hadiah login harian 7 hari, streak, dan klaim yang anti-exploit.",
+  "feat": [
+   "Streak 7 hari",
+   "Validasi server-side",
+   "UI klaim siap pakai",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/daily.png",
+  "name_en": "Daily Reward",
+  "desc_en": "7-day daily login rewards, streaks, and exploit-proof claiming.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "anticheat",
+  "name": "Anti-Cheat Dasar",
+  "cat": "system",
+  "icon": "shield",
+  "color": "#90e0a8",
+  "price": 250000,
+  "term": "sekali bayar",
+  "badge": "Baru",
+  "desc": "Deteksi speed/fly/teleport server-side + log pelanggaran ke Discord.",
+  "feat": [
+   "Cek kecepatan & teleport",
+   "Log ke webhook Discord",
+   "Kick/ban otomatis",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/anticheat.png",
+  "name_en": "Basic Anti-Cheat",
+  "desc_en": "Server-side speed/fly/teleport detection + violation logs to Discord.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "currency",
+  "name": "Currency & Ekonomi",
+  "cat": "system",
+  "icon": "coin",
+  "color": "#f4d35e",
+  "price": 150000,
+  "term": "sekali bayar",
+  "desc": "Mata uang game, leaderstats, dan API tambah/kurang yang aman dari exploit.",
+  "feat": [
+   "Leaderstats otomatis",
+   "API server-side aman",
+   "Format angka rapi (1.5K)",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/currency.png",
+  "name_en": "Currency & Economy",
+  "desc_en": "Game currency, leaderstats, and exploit-safe add/remove API.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "hud",
+  "name": "HUD Pack",
+  "cat": "ui",
+  "icon": "hud",
+  "color": "#4cc9f0",
+  "price": 200000,
+  "term": "sekali bayar",
+  "badge": "Best seller",
+  "best": 1,
+  "desc": "Health/mana bar, currency, tombol menu — gaya modern, ringan di HP.",
+  "feat": [
+   "Health, mana & XP bar",
+   "Tombol mobile-friendly",
+   "Animasi halus",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/hud.png",
+  "name_en": "HUD Pack",
+  "desc_en": "Health/mana bars, currency, menu buttons — modern style, mobile-light.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "shopui",
+  "name": "Shop UI",
+  "cat": "ui",
+  "icon": "shop",
+  "color": "#b5f13d",
+  "price": 175000,
+  "term": "sekali bayar",
+  "desc": "Antarmuka toko premium: kartu item, rarity color, preview & konfirmasi beli.",
+  "feat": [
+   "Kartu item + rarity",
+   "Preview & konfirmasi",
+   "Responsif semua layar",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/shopui.png",
+  "name_en": "Shop UI",
+  "desc_en": "Premium shop interface: item cards, rarity colors, preview & buy confirmation.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "menuui",
+  "name": "Main Menu UI",
+  "cat": "ui",
+  "icon": "menu",
+  "color": "#b388ff",
+  "price": 150000,
+  "term": "sekali bayar",
+  "desc": "Menu utama sinematik: Play, Settings, Credits, transisi kamera lobby.",
+  "feat": [
+   "Transisi kamera lobby",
+   "Settings (musik/SFX)",
+   "Loading screen custom",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/menuui.png",
+  "name_en": "Main Menu UI",
+  "desc_en": "Cinematic main menu: Play, Settings, Credits, lobby camera transitions.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "lobby",
+  "name": "Lobby Map",
+  "cat": "map",
+  "icon": "map",
+  "color": "#7bf1a8",
+  "price": 300000,
+  "term": "sekali bayar",
+  "desc": "Lobby stylized lengkap: spawn, portal mode, papan leaderboard, dekorasi.",
+  "feat": [
+   "Portal & area AFK",
+   "Papan leaderboard 3D",
+   "Optimasi part count",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/lobby.png",
+  "name_en": "Lobby Map",
+  "desc_en": "Complete stylized lobby: spawn, mode portals, leaderboard boards, decoration.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "obby",
+  "name": "Obby Map 50 Stage",
+  "cat": "map",
+  "icon": "obby",
+  "color": "#ffc531",
+  "price": 250000,
+  "term": "sekali bayar",
+  "desc": "50 stage obby bervariasi dengan checkpoint, skip stage, dan timer.",
+  "feat": [
+   "50 stage + checkpoint",
+   "Skip stage gamepass",
+   "Timer & best time",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/obby.png",
+  "name_en": "Obby Map 50 Stages",
+  "desc_en": "50 varied obby stages with checkpoints, stage skip, and timer.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "fullgame",
+  "name": "Full Game",
+  "cat": "paket",
+  "icon": "game",
+  "color": "#b5f13d",
+  "price": 500000,
+  "term": "per project",
+  "badge": "Best seller",
+  "best": 1,
+  "desc": "Game Roblox lengkap siap rilis: desain, map, UI, dan semua sistem.",
+  "feat": [
+   "Game design + core loop",
+   "Map, aset & UI",
+   "Semua sistem Luau",
+   "Launch + 30 hari bug-fix"
+  ],
+  "image": "/img/fullgame.png",
+  "name_en": "Full Game",
+  "desc_en": "Complete release-ready Roblox game: design, map, UI, and all systems.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "partner",
+  "name": "Studio Partner",
+  "cat": "paket",
+  "icon": "bot",
+  "color": "#4cc9f0",
+  "price": 5000000,
+  "term": "per bulan",
+  "desc": "Retainer bulanan untuk game yang sudah live: update, event, bug-fix.",
+  "feat": [
+   "Update konten bulanan",
+   "Bug fix & performa",
+   "Dukungan event/season",
+   "Respon prioritas"
+  ],
+  "image": "/img/partner.png",
+  "name_en": "Studio Partner",
+  "desc_en": "Monthly retainer for live games: updates, events, bug fixes.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ },
+ {
+  "id": "discordbot",
+  "name": "Discord Bot Komunitas",
+  "cat": "paket",
+  "icon": "bot",
+  "color": "#8b9cf9",
+  "price": 300000,
+  "term": "sekali bayar",
+  "badge": "Baru",
+  "desc": "Bot Discord: verifikasi member, role otomatis, dan pengumuman game.",
+  "feat": [
+   "Verifikasi & role otomatis",
+   "Pengumuman update game",
+   "Panel claim role",
+   "Garansi bug-fix 14 hari"
+  ],
+  "image": "/img/discordbot.png",
+  "name_en": "Community Discord Bot",
+  "desc_en": "Discord bot: member verification, auto roles, and game announcements.",
+  "feat_en": [
+   "Clean, documented Luau code",
+   "Anti-exploit server-side validation",
+   "Mobile & PC friendly",
+   "Free bug-fix warranty",
+   "Installation guide included"
+  ]
+ }
+]

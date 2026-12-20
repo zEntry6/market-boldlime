@@ -1,0 +1,74 @@
+{
+ "inventory": {
+  "page": null,
+  "desc": "A Roblox game inventory screen is open over a blocky outdoor environment, showing purchasable weapons and a player avata"
+ },
+ "quest": {
+  "page": "https://deltiasgaming.com/complete-beginners-guide-to-anime-kingdom-simulator-roblox/",
+  "desc": "A game interface screen titled \"Quests\" displays options for Main Quest and Side Quest, showing an active quest for \"Sla"
+ },
+ "shop": {
+  "page": "https://tecnobits.com/como-hacer-un-pase-de-juego-en-roblox-en-dispositivos-moviles/",
+  "desc": "A screenshot of a Roblox in-game store interface showing purchasable game passes for Robux. The image displays a pop-up "
+ },
+ "save": {
+  "page": null,
+  "desc": "A screenshot of Roblox Studio\u2019s Script Editor showing Lua code for saving player data with DataStoreService. The interfa"
+ },
+ "combat": {
+  "page": "https://picoo.io/",
+  "desc": "A screenshot from a Roblox game shows a sword combat arena set in a Japanese-style castle courtyard with cherry blossoms"
+ },
+ "pet": {
+  "page": "https://broizo.ru/happy-pet-simulator",
+  "desc": "A bright, cartoon promotional image for the Roblox game Pet Simulator X featuring three blocky animal pets against a rad"
+ },
+ "leaderboard": {
+  "page": null,
+  "desc": "A Roblox-style game leaderboard plaza displays five wooden signboards ranking players under bright blue sky. The scene i"
+ },
+ "daily": {
+  "page": "https://rblx-essentials.itch.io/classic-ui-kit",
+  "desc": "A Roblox game screenshot shows a bright, cartoon-style Daily Rewards menu overlaid on a gray studded floor under a blue "
+ },
+ "anticheat": {
+  "page": "https://chamscheats.com/blogs/roblox-hack-sites-and-account-safety",
+  "desc": "A digital illustration promotes Roblox account security with a central shield icon and safety labels. The image shows a "
+ },
+ "currency": {
+  "page": null,
+  "desc": "A Roblox game screenshot shows a player standing before a leaderboard displaying coin totals. The scene is set in a brig"
+ },
+ "hud": {
+  "page": "https://btc.ac.ke/envatol/How-To-Make-Character-Stats-UI-Roblox-1772827.html",
+  "desc": "A Roblox character stats UI mockup is displayed against a bright sky and green grid ground. The image shows a circular a"
+ },
+ "shopui": {
+  "page": null,
+  "desc": "A screenshot of a Roblox in-game shop interface showing purchasable items for Robux. The central pop-up window has three"
+ },
+ "menuui": {
+  "page": "https://projectreal.gg/es/docs/?tab=guides&guide=auto-execute",
+  "desc": "A screenshot of the Roblox website home page with a red box highlighting the blue Play button for a game. The image show"
+ },
+ "lobby": {
+  "page": "https://builtbybit.com/resources/roblox/maps/island/?page=9",
+  "desc": "A promotional graphic advertises a Roblox game lobby called 'Island Adventure' as a premium, tropical-themed map for cre"
+ },
+ "obby": {
+  "page": "https://triverse.ai/blog/how-to-make-a-roblox-game",
+  "desc": "A vibrant, colorful digital illustration depicts a Roblox-style obstacle course (obby) set high in the sky among clouds."
+ },
+ "fullgame": {
+  "page": "https://arcadex.web.id/why-roblox-players-quit-in-3-minutes-and-how-to-fix-it",
+  "desc": "This is a vibrant digital illustration promoting a blocky, open-world adventure game set across floating islands in the "
+ },
+ "partner": {
+  "page": "https://tecnobits.com/como-crear-un-juego-en-roblox-desde-cero-con-roblox-studio/",
+  "desc": "A 3D illustration promotes creating games in Roblox using Roblox Studio. The central figure is a stylized Roblox avatar "
+ },
+ "discordbot": {
+  "page": "https://www.neonfluxstudio.in/catalog",
+  "desc": "A stylized 3D illustration depicts a small robot as the centerpiece of a Discord-themed automation or bot interface, ren"
+ }
+}

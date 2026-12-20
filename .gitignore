@@ -1,0 +1,6 @@
+node_modules/
+dist/
+server/market.db
+hidden_state/
+.env
+*.log
